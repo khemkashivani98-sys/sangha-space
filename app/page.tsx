@@ -1,297 +1,280 @@
-export default function SanghaSpacePreview() {
+export default function SanghaSpace() {
   const categories = [
-    'AI',
-    'Climate',
-    'Robotics',
-    'Hackathons',
-    'Open Source',
-    'Biotech',
+    'Biology',
+    'Neuroscience',
+    'Synthetic Biology',
+    'Genomics',
+    'Bioengineering',
+    'Climate Biology',
+    'Cognition',
+    'Open Science',
   ];
 
-  const heroImages = [
-    'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop',
+  const images = [
+    'https://images.unsplash.com/photo-1532187643603-ba119ca4109e?q=80&w=1200&auto=format&fit=crop',
+    'https://images.unsplash.com/photo-1576086213369-97a306d36557?q=80&w=1200&auto=format&fit=crop',
+    'https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=1200&auto=format&fit=crop',
   ];
 
   return (
-    <div className="min-h-screen bg-[#09090b] text-white font-sans overflow-hidden relative">
+    <div className="min-h-screen bg-[#06070b] text-[#f5f5f4] overflow-hidden relative">
 
-      {/* Ambient glow */}
-      <div className="absolute inset-0 bg-gradient-to-b from-fuchsia-500/10 via-transparent to-transparent pointer-events-none" />
+      {/* Ambient Glow */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-indigo-500/10 blur-3xl rounded-full pointer-events-none" />
 
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-fuchsia-500/10 blur-3xl rounded-full pointer-events-none" />
-
-      <div className="absolute bottom-0 right-0 w-[700px] h-[400px] bg-purple-500/10 blur-3xl rounded-full pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-[700px] h-[500px] bg-emerald-500/10 blur-3xl rounded-full pointer-events-none" />
 
       {/* Navbar */}
-      <header className="border-b border-white/10 sticky top-0 bg-black/70 backdrop-blur z-50 relative">
+      <header className="border-b border-white/5 backdrop-blur-md bg-[#06070b]/80 sticky top-0 z-50">
+
         <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
 
           <div>
-            <h1 className="text-3xl font-bold tracking-tight">
+
+            <h1 className="text-2xl tracking-tight font-medium">
               Sangha Space
             </h1>
 
-            <p className="text-neutral-400 mt-1 text-sm">
-              Build ambitious projects with the right people.
+            <p className="text-sm text-neutral-500 mt-1">
+              Early interdisciplinary science collective
             </p>
+
           </div>
 
-          <div className="flex gap-3">
+          <div className="flex items-center gap-4">
 
             <a
-              href="#community"
-              className="border border-white/10 px-5 py-2 rounded-2xl hover:bg-white/5 transition"
+              href="#research"
+              className="text-sm text-neutral-500 hover:text-white transition"
             >
-              Explore
+              Research Directions
             </a>
 
             <a
               href="https://tally.so/r/7R1Z0P"
               target="_blank"
-              className="bg-white text-black px-5 py-2 rounded-2xl font-medium hover:opacity-90 transition"
+              className="border border-white/10 px-5 py-2 rounded-full text-sm hover:bg-white/[0.03] transition"
             >
-              Join Community
+              Join Collective
             </a>
 
           </div>
+
         </div>
+
       </header>
 
       {/* Hero */}
-      <section className="max-w-6xl mx-auto px-6 py-32 relative z-10">
+      <section className="max-w-6xl mx-auto px-6 pt-36 pb-28 relative z-10">
 
         <div className="max-w-5xl">
 
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#141414] border border-white/10 text-sm mb-8">
-            Early builder community
+          <div className="inline-flex items-center gap-2 px-4 py-2 border border-white/10 rounded-full text-sm text-neutral-500 bg-white/[0.02] mb-10">
+            Early interdisciplinary science collective
           </div>
 
-          <h2 className="text-6xl md:text-7xl font-bold leading-[0.95] tracking-tight max-w-4xl">
-            Find the right people
-            <span className="block text-neutral-500">
-              to build ambitious things with.
-            </span>
+          <h2 className="text-6xl md:text-7xl leading-[0.94] tracking-tight font-medium max-w-5xl text-[#f5f5f4]">
+
+            Find people worth
+            thinking, researching,
+            and discovering with.
+
           </h2>
 
-          <p className="text-xl text-neutral-400 mt-8 leading-relaxed max-w-3xl">
-            Sangha Space is an early community for students, developers,
-            researchers, designers, and founders looking for serious collaborators.
+          <p className="text-xl text-neutral-400 leading-relaxed mt-10 max-w-3xl">
+
+            Sangha Space is an early network for people drawn toward
+            biology, neuroscience, cognition, genomics, systems thinking,
+            climate science, and frontier research.
+
+            <br /><br />
+
+            A space for intellectually curious researchers, scientists,
+            designers, bioengineers, and ambitious thinkers looking
+            for meaningful collaboration and deeper scientific conversation.
+
           </p>
 
-          <div className="flex gap-4 mt-12 flex-wrap">
+          {/* Hero Buttons */}
+          <div className="flex flex-wrap gap-4 mt-14">
+
+            <a
+              href="https://tally.so/r/7R1Z0P"
+              target="_blank"
+              className="bg-[#f5f5f4] text-black px-7 py-4 rounded-full text-sm font-medium hover:opacity-90 transition"
+            >
+              Join Sangha Space
+            </a>
 
             <a
               href="https://tally.so/r/zx2eBa"
               target="_blank"
-              className="bg-white text-black px-7 py-4 rounded-2xl text-lg font-medium hover:opacity-90 transition"
+              className="border border-white/10 px-7 py-4 rounded-full text-sm text-white hover:bg-white/[0.03] transition"
             >
-              Start a Project
-            </a>
-
-            <a
-              href="https://tally.so/r/7R1Z0P"
-              target="_blank"
-              className="border border-white/10 px-7 py-4 rounded-2xl text-lg hover:bg-white/5 transition"
-            >
-              Join Community
+              Share Research Interest
             </a>
 
           </div>
 
           {/* Categories */}
-          <div className="flex flex-wrap gap-3 mt-10">
-            {categories.map((cat, index) => (
+          <div className="flex flex-wrap gap-3 mt-16">
+
+            {categories.map((item, index) => (
               <div
                 key={index}
-                className="px-4 py-2 rounded-full border border-white/10 bg-[#141414] text-sm text-neutral-300"
+                className="px-4 py-2 border border-white/10 rounded-full text-sm text-neutral-400 bg-white/[0.02]"
               >
-                {cat}
+                {item}
               </div>
             ))}
+
           </div>
 
           {/* Images */}
-          <div className="grid md:grid-cols-3 gap-5 mt-16 mb-16">
+          <div className="grid md:grid-cols-3 gap-5 mt-20">
 
-            {heroImages.map((image, index) => (
+            {images.map((image, index) => (
               <div
                 key={index}
-                className="relative overflow-hidden rounded-[28px] border border-white/10 h-[260px]"
+                className="overflow-hidden rounded-[28px] border border-white/10 h-[300px] relative"
               >
+
                 <img
                   src={image}
-                  alt="Builders collaborating"
-                  className="w-full h-full object-cover hover:scale-105 transition duration-500"
+                  alt="Scientific collaboration"
+                  className="w-full h-full object-cover"
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#06070b] via-transparent to-transparent" />
+
               </div>
             ))}
-
-          </div>
-
-          {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16">
-
-            <div className="bg-[#141414] border border-white/10 rounded-3xl p-6">
-              <div className="text-4xl font-bold">AI</div>
-              <div className="text-neutral-400 mt-2">
-                Builders & research
-              </div>
-            </div>
-
-            <div className="bg-[#141414] border border-white/10 rounded-3xl p-6">
-              <div className="text-4xl font-bold">Climate</div>
-              <div className="text-neutral-400 mt-2">
-                Sustainability ideas
-              </div>
-            </div>
-
-            <div className="bg-[#141414] border border-white/10 rounded-3xl p-6">
-              <div className="text-4xl font-bold">Robotics</div>
-              <div className="text-neutral-400 mt-2">
-                Hardware & engineering
-              </div>
-            </div>
-
-            <div className="bg-[#141414] border border-white/10 rounded-3xl p-6">
-              <div className="text-4xl font-bold">Startups</div>
-              <div className="text-neutral-400 mt-2">
-                Founders & hackathons
-              </div>
-            </div>
 
           </div>
 
         </div>
+
       </section>
 
-      {/* Community Themes */}
+      {/* Research Directions */}
       <section
-        id="community"
-        className="max-w-6xl mx-auto px-6 pb-28 relative z-10"
+        id="research"
+        className="max-w-6xl mx-auto px-6 py-28 relative z-10"
       >
 
         <div className="max-w-3xl">
 
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#141414] border border-white/10 text-sm mb-6">
-            Community Themes
+          <div className="text-sm uppercase tracking-[0.2em] text-neutral-500 mb-6">
+            Research Directions
           </div>
 
-          <h3 className="text-5xl md:text-6xl font-bold leading-tight">
-            What people are building.
+          <h3 className="text-5xl leading-tight tracking-tight font-medium">
+
+            Frontier questions explored
+            by the community.
+
           </h3>
 
-          <p className="text-xl text-neutral-400 mt-6 leading-relaxed">
-            Early members are exploring startups, research collaborations,
-            hackathon teams, climate projects, robotics labs, AI tooling,
-            and open-source ideas.
+          <p className="text-xl text-neutral-400 leading-relaxed mt-8">
+
+            Sangha Space exists for people interested in biological systems,
+            cognition, scientific discovery, and interdisciplinary thinking —
+            especially those searching for deeper intellectual communities
+            beyond traditional institutional boundaries.
+
           </p>
 
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 mt-16">
+        <div className="grid md:grid-cols-2 gap-8 mt-24">
 
-          <div className="bg-[#141414] border border-white/10 rounded-[32px] p-8">
+          <div className="border border-white/10 bg-white/[0.02] rounded-[36px] p-10">
 
-            <div className="text-sm text-fuchsia-300 mb-5">
-              AI & Research
+            <div className="text-sm text-emerald-300 mb-6">
+              Frontier Biology
             </div>
 
-            <h4 className="text-3xl font-semibold leading-snug">
-              ML tools, research collaborations, startup ideas.
+            <h4 className="text-4xl leading-tight font-medium">
+
+              Biological systems,
+              emergence, evolution,
+              and the architecture of life.
+
             </h4>
 
-            <p className="text-neutral-400 mt-6 leading-relaxed">
-              Connect with developers, researchers, and students exploring
-              applied AI and ambitious technical ideas.
+            <p className="text-neutral-400 leading-relaxed mt-8 text-lg">
+
+              Exploring life through systems biology,
+              synthetic biology, bioengineering,
+              and computational understanding.
+
             </p>
 
           </div>
 
-          <div className="bg-[#141414] border border-white/10 rounded-[32px] p-8">
+          <div className="border border-white/10 bg-white/[0.02] rounded-[36px] p-10">
 
-            <div className="text-sm text-cyan-300 mb-5">
-              Climate & Hardware
+            <div className="text-sm text-indigo-300 mb-6">
+              Neuroscience & Cognition
             </div>
 
-            <h4 className="text-3xl font-semibold leading-snug">
-              Robotics, climate systems, engineering teams.
+            <h4 className="text-4xl leading-tight font-medium">
+
+              Consciousness, cognition,
+              intelligence, and neural systems.
+
             </h4>
 
-            <p className="text-neutral-400 mt-6 leading-relaxed">
-              Meet people building ambitious hardware projects,
-              sustainability tools, and deep-tech ideas.
+            <p className="text-neutral-400 leading-relaxed mt-8 text-lg">
+
+              Intersections between neuroscience,
+              psychology, computation, philosophy,
+              and human understanding.
+
             </p>
 
           </div>
 
-          <div className="bg-[#141414] border border-white/10 rounded-[32px] p-8">
+          <div className="border border-white/10 bg-white/[0.02] rounded-[36px] p-10">
 
-            <div className="text-sm text-orange-300 mb-5">
-              Startups & Hackathons
+            <div className="text-sm text-cyan-300 mb-6">
+              Genomics & Bioinformatics
             </div>
 
-            <h4 className="text-3xl font-semibold leading-snug">
-              Find teammates for startups and hackathons.
+            <h4 className="text-4xl leading-tight font-medium">
+
+              Computation applied
+              to biological discovery.
+
             </h4>
 
-            <p className="text-neutral-400 mt-6 leading-relaxed">
-              Discover builders, designers, developers, and founders
-              looking for serious collaborators.
+            <p className="text-neutral-400 leading-relaxed mt-8 text-lg">
+
+              Sequencing, modeling, data-driven biology,
+              and new tools for understanding living systems.
+
             </p>
 
           </div>
 
-        </div>
+          <div className="border border-white/10 bg-white/[0.02] rounded-[36px] p-10">
 
-      </section>
+            <div className="text-sm text-violet-300 mb-6">
+              Open Science
+            </div>
 
-      {/* Features */}
-      <section className="bg-[#f5f5f4] text-black py-28 relative z-10">
+            <h4 className="text-4xl leading-tight font-medium">
 
-        <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-6">
+              Building new forms
+              of interdisciplinary research communities.
 
-          <div className="bg-[#e7e5e4] rounded-[32px] p-8">
-
-            <div className="text-4xl">👥</div>
-
-            <h4 className="text-3xl font-bold mt-6">
-              Meet People
             </h4>
 
-            <p className="mt-5 text-[#57534e] leading-relaxed text-lg">
-              Meet ambitious builders, hackers, researchers, and startup teammates.
-            </p>
+            <p className="text-neutral-400 leading-relaxed mt-8 text-lg">
 
-          </div>
+              Scientific collaboration, intellectual exchange,
+              research collectives, and meaningful long-term inquiry.
 
-          <div className="bg-[#e7e5e4] rounded-[32px] p-8">
-
-            <div className="text-4xl">🚀</div>
-
-            <h4 className="text-3xl font-bold mt-6">
-              Build Together
-            </h4>
-
-            <p className="mt-5 text-[#57534e] leading-relaxed text-lg">
-              Turn side projects and hackathons into real companies with the right team.
-            </p>
-
-          </div>
-
-          <div className="bg-[#e7e5e4] rounded-[32px] p-8">
-
-            <div className="text-4xl">🛡️</div>
-
-            <h4 className="text-3xl font-bold mt-6">
-              Serious Community
-            </h4>
-
-            <p className="mt-5 text-[#57534e] leading-relaxed text-lg">
-              Curated builders, focused collaboration, and ambitious ideas.
             </p>
 
           </div>
@@ -301,33 +284,40 @@ export default function SanghaSpacePreview() {
       </section>
 
       {/* CTA */}
-      <section className="max-w-7xl mx-auto px-6 py-28 relative z-10">
+      <section className="max-w-6xl mx-auto px-6 py-28 relative z-10">
 
-        <div className="bg-gradient-to-br from-fuchsia-600 to-purple-700 rounded-[40px] p-12 md:p-16 overflow-hidden relative shadow-2xl">
+        <div className="border border-white/10 bg-gradient-to-br from-indigo-500/[0.06] to-emerald-500/[0.04] rounded-[42px] p-14 md:p-16 relative overflow-hidden">
 
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.18),transparent_35%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.06),transparent_35%)]" />
 
-          <div className="relative z-10 max-w-3xl">
+          <div className="relative z-10 max-w-4xl">
 
-            <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm mb-6 backdrop-blur">
-              Early Community Access
+            <div className="text-sm uppercase tracking-[0.2em] text-neutral-500 mb-6">
+              Early Access
             </div>
 
-            <h3 className="text-5xl md:text-6xl font-bold leading-tight">
-              Meet people worth building with.
+            <h3 className="text-5xl md:text-6xl leading-tight tracking-tight font-medium">
+
+              Join an early collective of people drawn toward biology,
+              cognition, systems, and frontier science.
+
             </h3>
 
-            <p className="text-xl text-white/80 mt-8 leading-relaxed">
-              Join students, hackers, developers, researchers,
-              and founders building ambitious ideas together.
+            <p className="text-xl text-neutral-400 leading-relaxed mt-8 max-w-3xl">
+
+              Sangha Space is being shaped by researchers,
+              scientists, designers, bioengineers, and intellectually curious people
+              interested in meaningful scientific collaboration.
+
             </p>
 
-            <div className="flex gap-4 mt-10 flex-wrap">
+            {/* CTA Buttons */}
+            <div className="flex gap-4 flex-wrap mt-10">
 
               <a
                 href="https://tally.so/r/7R1Z0P"
                 target="_blank"
-                className="bg-white text-black px-7 py-4 rounded-2xl text-lg font-semibold hover:opacity-90 transition"
+                className="bg-[#f5f5f4] text-black px-7 py-4 rounded-full text-sm font-medium hover:opacity-90 transition"
               >
                 Join Sangha Space
               </a>
@@ -335,9 +325,9 @@ export default function SanghaSpacePreview() {
               <a
                 href="https://tally.so/r/zx2eBa"
                 target="_blank"
-                className="border border-white/30 px-7 py-4 rounded-2xl text-lg hover:bg-white/10 transition"
+                className="border border-white/10 px-7 py-4 rounded-full text-sm text-white hover:bg-white/[0.03] transition"
               >
-                Start a Project
+                Share Research Interest
               </a>
 
             </div>
@@ -349,45 +339,32 @@ export default function SanghaSpacePreview() {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-white/10 py-12 bg-black relative z-10">
+      <footer className="border-t border-white/5 py-14 relative z-10">
 
-        <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between gap-10">
 
           <div>
 
-            <h5 className="text-2xl font-semibold">
+            <h5 className="text-xl font-medium tracking-tight">
               Sangha Space
             </h5>
 
-            <p className="text-neutral-400 mt-3 leading-relaxed">
-              Built for people who actually want to create things together.
+            <p className="text-neutral-500 mt-4 max-w-md leading-relaxed">
+
+              An early interdisciplinary collective exploring
+              biology, cognition, scientific discovery,
+              and frontier research.
+
             </p>
 
           </div>
 
-          <div className="flex flex-col gap-3 text-neutral-400 text-sm">
+          <div className="flex flex-col gap-3 text-sm text-neutral-500">
 
-            <a href="#">About</a>
-            <a href="#community">Community</a>
-            <a href="#">Builders</a>
-            <a href="#">Collaborate</a>
+            <a href="#research">Research Directions</a>
+            <a href="https://tally.so/r/7R1Z0P">Join Collective</a>
+            <a href="https://tally.so/r/zx2eBa">Research Interests</a>
             <a href="mailto:hello@sanghaspace.com">Contact</a>
-
-          </div>
-
-          <div>
-
-            <p className="text-neutral-400 text-sm mb-4">
-              Join the early builder community.
-            </p>
-
-            <a
-              href="https://tally.so/r/7R1Z0P"
-              target="_blank"
-              className="inline-flex bg-white text-black px-5 py-3 rounded-2xl font-medium"
-            >
-              Apply to Join
-            </a>
 
           </div>
 
