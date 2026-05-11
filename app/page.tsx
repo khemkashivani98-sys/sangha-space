@@ -11,21 +11,23 @@ export default function SanghaSpace() {
   ];
 
   const images = [
-    'https://images.unsplash.com/photo-1532187643603-ba119ca4109e?q=80&w=1200&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1576086213369-97a306d36557?q=80&w=1200&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=1200&auto=format&fit=crop',
+    'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?q=80&w=1200&auto=format&fit=crop',
+    'https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1200&auto=format&fit=crop',
+    'https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?q=80&w=1200&auto=format&fit=crop',
   ];
 
   return (
-    <div className="min-h-screen bg-[#06070b] text-[#f5f5f4] overflow-hidden relative">
+    <div className="min-h-screen bg-[#05060a] text-[#f5f5f4] overflow-hidden relative">
 
       {/* Ambient Glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-indigo-500/10 blur-3xl rounded-full pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-violet-500/20 blur-3xl rounded-full pointer-events-none" />
 
-      <div className="absolute bottom-0 right-0 w-[700px] h-[500px] bg-emerald-500/10 blur-3xl rounded-full pointer-events-none" />
+      <div className="absolute top-[40%] right-0 w-[700px] h-[500px] bg-emerald-500/10 blur-3xl rounded-full pointer-events-none" />
+
+      <div className="absolute bottom-0 left-[10%] w-[600px] h-[400px] bg-blue-500/10 blur-3xl rounded-full pointer-events-none" />
 
       {/* Navbar */}
-      <header className="border-b border-white/5 backdrop-blur-md bg-[#06070b]/80 sticky top-0 z-50">
+      <header className="border-b border-white/5 backdrop-blur-md bg-[#05060a]/80 sticky top-0 z-50">
 
         <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
 
@@ -53,6 +55,7 @@ export default function SanghaSpace() {
             <a
               href="https://tally.so/r/7R1Z0P"
               target="_blank"
+              rel="noopener noreferrer"
               className="border border-white/10 px-5 py-2 rounded-full text-sm hover:bg-white/[0.03] transition"
             >
               Join Collective
@@ -69,11 +72,11 @@ export default function SanghaSpace() {
 
         <div className="max-w-5xl">
 
-          <div className="inline-flex items-center gap-2 px-4 py-2 border border-white/10 rounded-full text-sm text-neutral-500 bg-white/[0.02] mb-10">
+          <div className="inline-flex items-center gap-2 px-4 py-2 border border-white/10 rounded-full text-sm text-neutral-400 bg-white/[0.03] mb-10">
             Early interdisciplinary science collective
           </div>
 
-          <h2 className="text-6xl md:text-7xl leading-[0.94] tracking-tight font-medium max-w-5xl text-[#f5f5f4]">
+          <h2 className="text-6xl md:text-7xl leading-[0.92] tracking-tight font-medium max-w-5xl text-[#f5f5f4]">
 
             Find people worth
             thinking, researching,
@@ -101,14 +104,18 @@ export default function SanghaSpace() {
             <a
               href="https://tally.so/r/7R1Z0P"
               target="_blank"
-              className="bg-[#f5f5f4] text-black px-7 py-4 rounded-full text-sm font-medium hover:opacity-90 transition"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center bg-white text-black px-8 py-4 rounded-full text-sm font-semibold shadow-lg hover:scale-[1.02] hover:opacity-95 transition-all duration-300"
             >
-              Join Sangha Space
+              <span className="text-black">
+                Join Sangha Space
+              </span>
             </a>
 
             <a
               href="https://tally.so/r/zx2eBa"
               target="_blank"
+              rel="noopener noreferrer"
               className="border border-white/10 px-7 py-4 rounded-full text-sm text-white hover:bg-white/[0.03] transition"
             >
               Share Research Interest
@@ -122,7 +129,7 @@ export default function SanghaSpace() {
             {categories.map((item, index) => (
               <div
                 key={index}
-                className="px-4 py-2 border border-white/10 rounded-full text-sm text-neutral-400 bg-white/[0.02]"
+                className="px-4 py-2 border border-white/10 rounded-full text-sm text-neutral-400 bg-white/[0.03]"
               >
                 {item}
               </div>
@@ -136,16 +143,16 @@ export default function SanghaSpace() {
             {images.map((image, index) => (
               <div
                 key={index}
-                className="overflow-hidden rounded-[28px] border border-white/10 h-[300px] relative"
+                className="overflow-hidden rounded-[30px] border border-white/10 h-[320px] relative"
               >
 
                 <img
                   src={image}
                   alt="Scientific collaboration"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover hover:scale-105 transition duration-700"
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#06070b] via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#05060a] via-transparent to-transparent" />
 
               </div>
             ))}
@@ -188,7 +195,7 @@ export default function SanghaSpace() {
 
         <div className="grid md:grid-cols-2 gap-8 mt-24">
 
-          <div className="border border-white/10 bg-white/[0.02] rounded-[36px] p-10">
+          <div className="research-card rounded-[36px] p-10">
 
             <div className="text-sm text-emerald-300 mb-6">
               Frontier Biology
@@ -212,9 +219,9 @@ export default function SanghaSpace() {
 
           </div>
 
-          <div className="border border-white/10 bg-white/[0.02] rounded-[36px] p-10">
+          <div className="research-card rounded-[36px] p-10">
 
-            <div className="text-sm text-indigo-300 mb-6">
+            <div className="text-sm text-violet-300 mb-6">
               Neuroscience & Cognition
             </div>
 
@@ -235,7 +242,7 @@ export default function SanghaSpace() {
 
           </div>
 
-          <div className="border border-white/10 bg-white/[0.02] rounded-[36px] p-10">
+          <div className="research-card rounded-[36px] p-10">
 
             <div className="text-sm text-cyan-300 mb-6">
               Genomics & Bioinformatics
@@ -257,9 +264,9 @@ export default function SanghaSpace() {
 
           </div>
 
-          <div className="border border-white/10 bg-white/[0.02] rounded-[36px] p-10">
+          <div className="research-card rounded-[36px] p-10">
 
-            <div className="text-sm text-violet-300 mb-6">
+            <div className="text-sm text-pink-300 mb-6">
               Open Science
             </div>
 
@@ -286,13 +293,13 @@ export default function SanghaSpace() {
       {/* CTA */}
       <section className="max-w-6xl mx-auto px-6 py-28 relative z-10">
 
-        <div className="border border-white/10 bg-gradient-to-br from-indigo-500/[0.06] to-emerald-500/[0.04] rounded-[42px] p-14 md:p-16 relative overflow-hidden">
+        <div className="border border-white/10 bg-gradient-to-br from-violet-500/[0.12] via-blue-500/[0.06] to-emerald-500/[0.08] rounded-[42px] p-14 md:p-16 relative overflow-hidden">
 
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.06),transparent_35%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.08),transparent_35%)]" />
 
           <div className="relative z-10 max-w-4xl">
 
-            <div className="text-sm uppercase tracking-[0.2em] text-neutral-500 mb-6">
+            <div className="text-sm uppercase tracking-[0.2em] text-neutral-400 mb-6">
               Early Access
             </div>
 
@@ -303,7 +310,7 @@ export default function SanghaSpace() {
 
             </h3>
 
-            <p className="text-xl text-neutral-400 leading-relaxed mt-8 max-w-3xl">
+            <p className="text-xl text-neutral-300 leading-relaxed mt-8 max-w-3xl">
 
               Sangha Space is being shaped by researchers,
               scientists, designers, bioengineers, and intellectually curious people
@@ -317,14 +324,18 @@ export default function SanghaSpace() {
               <a
                 href="https://tally.so/r/7R1Z0P"
                 target="_blank"
-                className="bg-[#f5f5f4] text-black px-7 py-4 rounded-full text-sm font-medium hover:opacity-90 transition"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center bg-white text-black px-8 py-4 rounded-full text-sm font-semibold shadow-lg hover:scale-[1.02] hover:opacity-95 transition-all duration-300"
               >
-                Join Sangha Space
+                <span className="text-black">
+                  Join Sangha Space
+                </span>
               </a>
 
               <a
                 href="https://tally.so/r/zx2eBa"
                 target="_blank"
+                rel="noopener noreferrer"
                 className="border border-white/10 px-7 py-4 rounded-full text-sm text-white hover:bg-white/[0.03] transition"
               >
                 Share Research Interest
